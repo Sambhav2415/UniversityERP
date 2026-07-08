@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Java
+*.class
+
+# Logs
+*.log
+
+# Local configuration
+config.properties
+
+# OS
+.DS_Store
+Thumbs.db
